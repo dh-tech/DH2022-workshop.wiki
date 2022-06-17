@@ -1,5 +1,5 @@
 
-Various technical components will need to be made available to workshop participants.   Most will be hosted online someplace.  We should make some decisions about where they will hosted, and whether we have any fallback implementations to use.  Also what if any preparations are needed for the provisioning of the software.  Of course, we want to minimize the preparations by the participants (experience shows that they won't even know about them until the workshop starts) but we want to identify them.
+Various technical components will need to be made available to workshop participants.   Most will be hosted online someplace.  We should make some decisions about where they will be hosted, and whether we have any fallback implementations to use (in case of a service outage).  Also what if any preparations are needed for the provisioning of the software.  Of course, we want to minimize the preparations by the participants (experience shows that they won't even know about them until the workshop starts) but we want to identify them.
 
 ## Recogito
 
@@ -37,6 +37,8 @@ There is a blazegraph docker container that is available:  https://hub.docker.co
 Should we host one someplace for everyone to use?  Or expect participants to go through installing docker (or other container)?
 
 If we provision it for everyone to share, where would we host this?
+
+(I suppose another option is Neptune, under an AWS free tier account?).
 
 ### Local Fallback
 
