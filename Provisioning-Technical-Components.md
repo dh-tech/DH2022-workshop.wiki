@@ -51,6 +51,8 @@ If we provision it for everyone to share, where would we host this?
 
 ### Online
 
+https://tljh.jupyter.org/en/latest/ has recipes for deployment on various services.
+
 ### Local Fallback
 
 ### Preparations by Team
