@@ -1,5 +1,5 @@
 
-Various technical components will need to be made available to workshop participants.   Most will be hosted online someplace.  We should make some decisions about where they will hosted, and whether we have any fallback implementations to use.  Also what if any preparations are needed for the provisioning of the software.  Of course, we want to minimize the preparations that the participants need but we want to identify them.
+Various technical components will need to be made available to workshop participants.   Most will be hosted online someplace.  We should make some decisions about where they will hosted, and whether we have any fallback implementations to use.  Also what if any preparations are needed for the provisioning of the software.  Of course, we want to minimize the preparations by the participants (experience shows that they won't even know about them until the workshop starts) but we want to identify them.
 
 ## Recogito
 
