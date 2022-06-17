@@ -53,8 +53,8 @@ If we provision it for everyone to share, where would we host this?
 
 ### Local Fallback
 
-### Preparations needed by Team
+### Preparations by Team
 
-### Preparations needed by Participants
+### Preparations by Participants
 
 ## Other?
