@@ -11,9 +11,9 @@ https://recogito.pelagios.org
 
 Should we put together a docker container from https://github.com/pelagios/recogito2 as a fallback?
 
-### Preparations needed by Team
+### Preparations by Team
 
-### Preparations needed by participants
+### Preparations by participants
  
 ## Protege (WebProtege)
 
@@ -25,9 +25,9 @@ https://webprotege.stanford.edu/
 
 Desktop Protégé https://protege.stanford.edu/
 
-### Preparations needed by Team
+### Preparations by Team
 
-### Preparations needed by Participants
+### Preparations by Participants
 
 ## Blazegraph
 
@@ -40,9 +40,9 @@ If we provision it for everyone to share, where would we host this?
 
 ### Local Fallback
 
-### Preparations needed by Team
+### Preparations by Team
 
-### Preparations needed by Participants
+### Preparations by Participants
 
 
 ## Jupyter Notebooks
