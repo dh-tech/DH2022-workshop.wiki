@@ -19,9 +19,13 @@ Should we put together a docker container from https://github.com/pelagios/recog
 
 ### Online (WebProtégé)
 
-https://webprotege.stanford.edu/
+https://webprotege.stanford.edu/ 
+
+Comment Malte: the online version gives an error while looking at individuals, we need to use the desktop version
 
 ### Local Fallback
+
+We need to require participants to have this ready for the workshop.
 
 Desktop Protégé https://protege.stanford.edu/
 
