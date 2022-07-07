@@ -1,12 +1,24 @@
+# Annotation in Recogito
+
+- annotate over plain text (not XML, this might fail validation)
+- todo: provide text snippet (full bible might be long)
+- mouseover => allows to annotate all strings of the same value at once
+- links between entities
+
 # From Recogito to Protege
 
 Download annotated data from Recogito in JSON-LD format. Simple search and replace is necessary for annotated places!
 
 Replace "Feature" with ""https://www.geonames.org/ontology/Feature"" yields JSON-LD files that can be loaded into Protege Desktop. 
 
+# Annotation in Protege
+
+- owl:sameAs links between entity mentions?
+- create ontology of biblical beings (e.g. ethnicity)
+
 # From Protege to Blazegraph
 
-To my knowledge there are no transformations necessary as blazegraph reads JSON-LD.
+- Malte: To my knowledge there are no transformations necessary as blazegraph reads JSON-LD.
 
 # From Blazegrap to Jupyter
 
