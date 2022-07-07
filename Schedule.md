@@ -1,8 +1,9 @@
 # Anticipated Workshop Schedule
 
 **9am - 9:50am ET**
-- Introduction (10min)
-- Intro to the Semantic Web and Linked Data (20min) (Christian)
+- Introduction (5min) (Rennie)
+- DHTech (5min) (Julia)
+- Intro to the Semantic Web, Linked Data, SPARQL (20min) (Christian)
 - Tool Intros (20min, 5min each)
     - Pelagios/Recogito (Robert)
     - Protégé (Christian)
@@ -30,10 +31,6 @@
          - load ontology
          - explore ontology
          - scope notes
-         #- Fix JSON-LD file in editor
-         #- Load JSON-LD file
-         #- **tbd**
-    #- Work with own dataset (20min)
 
 **11:05am - 11:10am ET Break**
 
