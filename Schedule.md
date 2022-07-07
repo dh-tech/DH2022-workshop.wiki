@@ -2,51 +2,57 @@
 
 **9am - 9:50am ET**
 - Introduction (10min)
-- Intro to the Semantic Web and Linked Data (20min)
+- Intro to the Semantic Web and Linked Data (20min) (Christian)
 - Tool Intros (20min, 5min each)
-    - Pelagios/Recogito
-    - Protégé
-    - BlazeGraph
-    - Jupyter NB for overall workflow
+    - Pelagios/Recogito (Robert)
+    - Protégé (Christian)
+    - BlazeGraph. (Robert)
+    - Jupyter NB for overall workflow (Robert)
 
 **9:50am - 10am ET Break**
 
 **10am - 10:45am ET**
-- Intro to example data (5min)
-- Annotating data in Recogito
+- Intro to example data (5min) (Christian)
+- Annotating data in Recogito (Christian)
      - Walk through with example data (20min)
          - create account
          - download data from GitHub
          - upload data into Recogito
          - hand-annotate a few terms
          - run NER
+         - annotate "father of" relationship
          - export JSON-LD
-     - Work with own dataset (20min)
+     - Work with own dataset (30min)
 
-**10:45am - 11:25am ET**
--  Using Protege 
+**10:45am - 11:05am ET**
+-  Using Protege (Robert)
     - Walk through with example data (20min)
-         - Fix JSON-LD file in editor
-         - Load JSON-LD fille
-         - **tbd**
-    - Work with own dataset (20min)
+         - load ontology
+         - explore ontology
+         - scope notes
+         #- Fix JSON-LD file in editor
+         #- Load JSON-LD file
+         #- **tbd**
+    #- Work with own dataset (20min)
 
-**11:25am - 11:30am ET Break**
+**11:05am - 11:10am ET Break**
 
-**11:30am - 12:10pm ET**
--  Ingest data into Blazegraph
+**11:10am - 12:10pm ET**
+-  Ingest data into Blazegraph (Robert/Malte)
     - Walk through with example data (20min)
-         - **tbd**
-    - Work with own dataset (20min)
+         - map relationship to ontology relation
+         - run notebooks to ingest data
+    - Work with own dataset (30min)
 
 **12:10pm - 12:30pm ET**
-- Query data from Jupyther Notebook
+- Query data from Jupyther Notebook (Malte/Robert)
     - Walk through with example data (20min)
-          - **tbd**
+          - query relations between entities to create a graph and plot it
+          - create a map from geojson (Malte still working on)
 
 **12:30pm - 1pm ET**
-- Showcasing of demo projects (what could you do with this data)
-- Discussion
+- Mandala K-Maps project (Rennie) (10min) 
+- Discussion (20min)
     - Is this useful?
     - Do you think you'll use it?
     - What resources are required for such a project?
