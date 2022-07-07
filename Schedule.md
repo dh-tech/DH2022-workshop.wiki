@@ -2,6 +2,7 @@
 
 **9am - 9:50am ET**
 - Introduction (5min) (Rennie)
+    - Goal: know how to talk to the people who will eventually implement a project
 - DHTech (5min) (Julia)
 - Intro to the Semantic Web, Linked Data, SPARQL (20min) (Christian)
 - Tool Intros (20min, 5min each)
