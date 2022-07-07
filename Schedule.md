@@ -43,13 +43,13 @@
     - Work with own dataset (30min)
 
 **12:10pm - 12:30pm ET**
-- Query data from Jupyther Notebook (Malte/Robert)
+- Query data from Jupyter Notebook (Malte/Robert)
     - Walk through with example data (20min)
           - query relations between entities to create a graph and plot it
           - create a map from geojson (Malte still working on)
 
 **12:30pm - 1pm ET**
-- Mandala K-Maps project (Rennie) (10min) 
+- Mandala KMaps project (Rennie) (10min) 
 - Discussion (20min)
     - Is this useful?
     - Do you think you'll use it?
