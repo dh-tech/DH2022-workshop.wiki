@@ -13,7 +13,7 @@
 
 **9:50am - 10am ET Break**
 
-**10am - 10:45am ET**
+**10am - 10:55am ET**
 - Intro to example data (5min) (Christian)
 - Annotating data in Recogito (Christian)
      - Walk through with example data (20min)
@@ -26,16 +26,16 @@
          - export JSON-LD
      - Work with own dataset (30min)
 
-**10:45am - 11:05am ET**
+**10:55am - 11:15am ET**
 -  Using Protege (Robert)
     - Walk through with example data (20min)
          - load ontology
          - explore ontology
          - scope notes
 
-**11:05am - 11:10am ET Break**
+**11:15am - 11:20am ET Break**
 
-**11:10am - 12:10pm ET**
+**11:20am - 12:10pm ET**
 -  Ingest data into Blazegraph (Robert/Malte)
     - Walk through with example data (20min)
          - map relationship to ontology relation
