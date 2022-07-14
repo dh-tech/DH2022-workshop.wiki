@@ -37,6 +37,7 @@
 
 **11:20am - 12:10pm ET**
 -  Ingest data into Blazegraph (Robert/Malte)
+    - [https://c101-053.cloud.gwdg.de/](https://c101-053.cloud.gwdg.de/)
     - Walk through with example data (20min)
          - map relationship to ontology relation
          - run notebooks to ingest data
