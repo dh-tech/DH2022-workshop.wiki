@@ -5,6 +5,12 @@
 - mouseover => allows to annotate all strings of the same value at once
 - links between entities
 
+# From Recogito to Blazegraph
+
+- Use JSON-LD with notebooks by Robert
+- To load coordinates after each line `"type": "Feature",` add `"@context":"https://geojson.org/geojson-ld/geojson-context.jsonld",`
+- Once the JSON-LD is loaded to Blazegraph, coordinates can be read and transformed into GEOJSON with Maltes notebook
+
 # From Recogito to Protege
 
 Download annotated data from Recogito in JSON-LD format. Simple search and replace is necessary for annotated places!
