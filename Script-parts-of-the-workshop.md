@@ -9,6 +9,7 @@
 
 - Use JSON-LD with notebooks by Robert
 - To load coordinates after each line `"type": "Feature",` add `"@context":"https://geojson.org/geojson-ld/geojson-context.jsonld",`
+  - There is an extra notebook that runs this step
 - Once the JSON-LD is loaded to Blazegraph, coordinates can be read and transformed into GEOJSON with Maltes notebook
 
 # From Recogito to Protege
