@@ -1,5 +1,7 @@
 # Anticipated Workshop Schedule
 
+> Note: schedule now published under https://dh-tech.github.io/DH2022-workshop/, edit under https://github.com/dh-tech/DH2022-workshop/blob/main/docs/index.md
+
 **9am - 9:50am ET**
 - Introduction (5min) (Rennie)
     - Goal: know how to talk to the people who will eventually implement a project
